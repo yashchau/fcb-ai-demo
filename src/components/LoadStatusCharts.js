@@ -23,6 +23,10 @@ const LoadStatusCharts = () => {
         dominantBaseline="central"
         fontSize={12}
         fontWeight="bold"
+        style={{ 
+          textShadow: '1px 1px 2px rgba(0,0,0,0.5)',
+          transition: 'all 0.3s ease'
+        }}
       >
         {`${(percent * 100).toFixed(0)}%`}
       </text>
